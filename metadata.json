@@ -1,0 +1,6 @@
+{
+  "name": "Elegant Jewellery",
+  "description": "Timeless Indian gold, diamond, silver, and bridal jewellery boutique in Chandrayangutta, Bandlaguda, Hyderabad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
